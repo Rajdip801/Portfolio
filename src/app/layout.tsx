@@ -5,7 +5,7 @@ import LenisProvider from "@/components/LenisProvider";
 export const metadata: Metadata = {
   title: "Rajdip Ghosh | Full-Stack Technical Lead & Web Operations Architect",
   description:
-    "Award-winning portfolio of Rajdip Ghosh: Technical Lead specializing in Next.js, Python automation pipelines, sub-1.2s Core Web Vitals remediation, and enterprise cloud operations.",
+    "Technical Lead specializing in Next.js, Python automation pipelines, sub-1.2s Core Web Vitals remediation, and enterprise cloud operations.",
   authors: [{ name: "Rajdip Ghosh" }],
   keywords: [
     "Rajdip Ghosh",
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     "Core Web Vitals",
     "Full-Stack Architect",
   ],
+  publisher: "Rajdip Ghosh",
 };
 
 const jsonLd = {
@@ -24,7 +25,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://rajdipghosh.dev/#person",
       name: "Rajdip Ghosh",
-      jobTitle: "Technical Lead & Point of Contact (POC)",
+      jobTitle: "Technical Lead & Web Operations Architect",
       worksFor: {
         "@type": "Organization",
         name: "IB Arts Pvt. Ltd.",
