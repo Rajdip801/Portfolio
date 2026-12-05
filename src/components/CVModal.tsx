@@ -75,10 +75,10 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
             <div>
               <h2 className="text-3xl font-extrabold text-white">Rajdip Ghosh</h2>
               <p className="text-cyan-400 font-mono text-sm mt-1">
-                Full-Stack Technical Lead &amp; Web Operations Architect
+                Technical Lead &amp; Full-Stack Developer
               </p>
               <p className="text-slate-400 text-xs mt-1">
-                Kolkata, India • Open to Remote, Travel &amp; On-Site Engagements
+                Kolkata, India • Open to Remote, Relocation &amp; On-Site Roles
               </p>
             </div>
             <div className="text-xs font-mono text-slate-400 space-y-1">
@@ -86,10 +86,12 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
                 Email: <span className="text-slate-200">og.rajdip@gmail.com</span>
               </div>
               <div>
-                Credentials: <span className="text-emerald-400 font-bold">Deloitte Certified</span>
+                Credentials:{" "}
+                <span className="text-emerald-400 font-bold">Deloitte Certified</span>
               </div>
               <div>
-                Accounts Managed: <span className="text-cyan-300">50+ Enterprise Clients</span>
+                Portfolio Scope:{" "}
+                <span className="text-cyan-300">50+ Active Client Projects</span>
               </div>
             </div>
           </div>
@@ -100,8 +102,49 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
               Executive Summary
             </h3>
             <p className="text-slate-300 text-sm leading-relaxed">
-              High-impact Full-Stack Technical Lead with 4+ years of experience leading engineering squads, executing sub-1.2s Core Web Vitals site speed modernizations, and building fault-tolerant Python ETL lead ingestion pipelines for 50+ enterprise North American client accounts. Expert in Next.js App Router, React 19, Node.js, Python, PostgreSQL, and Make.com automations.
+              Technical Lead and Full-Stack Developer with 4+ years of experience building scalable web applications, orchestrating Agentic &amp; Generative AI workflow automations, and leading engineering squads across 50+ international client properties. Specialized in React, Next.js, Django, Node.js, PHP, MySQL/Supabase, Cloudflare optimization, Make.com automation pipelines, and Technical SEO.
             </p>
+          </div>
+
+          {/* Core Technical Stack */}
+          <div>
+            <h3 className="text-sm font-mono font-bold text-cyan-400 uppercase tracking-widest mb-3">
+              Core Technical Stack
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div className="bg-white/[0.02] border border-white/[0.06] rounded-xl p-3">
+                <span className="font-mono font-bold text-white block mb-1">
+                  Full-Stack Engineering
+                </span>
+                <span className="text-slate-300">
+                  React, Next.js (App Router), Django, Node.js, Express, PHP, TypeScript, JavaScript
+                </span>
+              </div>
+              <div className="bg-white/[0.02] border border-white/[0.06] rounded-xl p-3">
+                <span className="font-mono font-bold text-white block mb-1">
+                  AI &amp; Workflow Automation
+                </span>
+                <span className="text-slate-300">
+                  Agentic AI Workflows, Generative AI, LLM API Integrations, Make.com, Python Scripting
+                </span>
+              </div>
+              <div className="bg-white/[0.02] border border-white/[0.06] rounded-xl p-3">
+                <span className="font-mono font-bold text-white block mb-1">
+                  Database, Cloud &amp; DevOps
+                </span>
+                <span className="text-slate-300">
+                  MySQL, Supabase, Cloudflare, Vercel, Git/Bitbucket, Staging-First CI/CD
+                </span>
+              </div>
+              <div className="bg-white/[0.02] border border-white/[0.06] rounded-xl p-3">
+                <span className="font-mono font-bold text-white block mb-1">
+                  CMS, Performance &amp; SEO
+                </span>
+                <span className="text-slate-300">
+                  Enterprise WordPress, Shopify, HubSpot, Core Web Vitals, Technical SEO
+                </span>
+              </div>
+            </div>
           </div>
 
           {/* Experience */}
@@ -115,27 +158,27 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
               <div className="border-l-2 border-cyan-500 pl-4 space-y-1.5">
                 <div className="flex justify-between items-start flex-wrap">
                   <span className="font-bold text-white text-base">
-                    Technical Lead &amp; Point of Contact (POC)
+                    Technical Lead &amp; Project Point of Contact (POC)
                   </span>
                   <span className="text-xs font-mono text-cyan-300">
-                    2025 — Present
+                    Sep 2025 — Present
                   </span>
                 </div>
                 <div className="text-xs font-mono text-slate-400">
-                  IB Arts Pvt. Ltd. (JHSEO Agency, USA)
+                  IB Arts Pvt. Ltd. (Sub-brand of JHSEO Agency, USA) • Kolkata, India
                 </div>
                 <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside pt-1">
                   <li>
-                    Directed full-stack engineering operations across 50+ enterprise client accounts.
+                    Lead full-stack engineering delivery and act as primary technical POC across 50+ international web properties spanning custom builds, Shopify, HubSpot, and enterprise WordPress architectures.
                   </li>
                   <li>
-                    Led Next.js frontend overhauls, achieving sub-1.2s Core Web Vitals LCP and sub-100ms INP benchmarks.
+                    Enforce staging-first Git deployment workflows, modular child-theme standards, and Cloudflare edge caching to maintain zero-downtime releases.
                   </li>
                   <li>
-                    Built automated Python &amp; Make.com CRM lead ingestion pipelines with 85% processing latency reduction.
+                    Architect automated operational pipelines using Python, Make.com, and LLM APIs—integrating Generative and Agentic AI workflows to streamline reporting and data syncing.
                   </li>
                   <li>
-                    Served as prime Technical POC interfacing between US client leadership and engineering teams.
+                    Drive Core Web Vitals and Technical SEO overhauls, consistently elevating Lighthouse performance scores and search visibility across client domains.
                   </li>
                 </ul>
               </div>
@@ -147,21 +190,21 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
                     Full-Stack Developer
                   </span>
                   <span className="text-xs font-mono text-slate-400">
-                    2022 — 2023
+                    Aug 2024 — Aug 2025
                   </span>
                 </div>
                 <div className="text-xs font-mono text-slate-400">
-                  The BLUR (Kolkata, India)
+                  The BLUR • Kolkata, India
                 </div>
                 <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside pt-1">
                   <li>
-                    Built high-throughput web applications using React, Node.js, Express, and PostgreSQL.
+                    Developed and deployed custom full-stack web applications using React, Node.js, PHP/MySQL, and REST APIs.
                   </li>
                   <li>
-                    Designed custom RBAC security schemas and payment gateway webhook handlers.
+                    Built responsive, high-converting client platforms with custom backend integrations and optimized SQL query execution.
                   </li>
                   <li>
-                    Optimized PostgreSQL queries and implemented Redis caching to cut server response overhead by 40%.
+                    Collaborated directly with design and product teams to translate business requirements into clean, maintainable production code.
                   </li>
                 </ul>
               </div>
@@ -170,32 +213,63 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
               <div className="border-l-2 border-slate-600 pl-4 space-y-1.5">
                 <div className="flex justify-between items-start flex-wrap">
                   <span className="font-bold text-white text-base">
-                    Software Developer &amp; Technical Trainer
+                    IT Trainer &amp; Full-Stack Developer
                   </span>
                   <span className="text-xs font-mono text-slate-400">
-                    2021 — 2022
+                    Nov 2022 — Feb 2024
                   </span>
                 </div>
                 <div className="text-xs font-mono text-slate-400">
-                  Shikharty Infotech (Siliguri, India)
+                  Shikharty Infotech • Kolkata, India
                 </div>
                 <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside pt-1">
                   <li>
-                    Delivered modern responsive web applications and managed production software releases.
+                    Delivered hands-on technical training in Django, React, Java/Spring fundamentals, modern web technologies, and cybersecurity.
                   </li>
                   <li>
-                    Mentored 100+ junior developers in JavaScript ES6+, React, and modern web architecture.
+                    Built internal and client-facing full-stack web modules while mentoring junior developers in Git workflows and clean architecture.
                   </li>
                 </ul>
               </div>
             </div>
           </div>
 
+          {/* Featured Active Builds */}
+          <div>
+            <h3 className="text-sm font-mono font-bold text-cyan-400 uppercase tracking-widest mb-3">
+              Featured Full-Stack Engineering Builds
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+              <div className="border border-white/[0.08] bg-white/[0.02] rounded-xl p-4 space-y-1.5">
+                <div className="font-bold text-white">
+                  Full-Stack Publishing &amp; Content Platform
+                </div>
+                <div className="font-mono text-[11px] text-cyan-300">
+                  Django • Python • Technical SEO Routing
+                </div>
+                <p className="text-slate-300 leading-relaxed">
+                  Modular Django web platform engineered with relational database modeling, dynamic <code className="text-cyan-200">sitemap.xml</code> and <code className="text-cyan-200">robots.txt</code> routing, and environment-isolated production deployment.
+                </p>
+              </div>
+              <div className="border border-white/[0.08] bg-white/[0.02] rounded-xl p-4 space-y-1.5">
+                <div className="font-bold text-white">
+                  Interactive Developer Portfolio &amp; Showcase
+                </div>
+                <div className="font-mono text-[11px] text-cyan-300">
+                  Next.js • React • TypeScript • Tailwind CSS
+                </div>
+                <p className="text-slate-300 leading-relaxed">
+                  High-performance animated portfolio built with Next.js App Router, showcasing full-stack architecture, AI workflow automations, and Core Web Vitals optimization.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Education & Certifications */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2 border-t border-white/[0.08]">
             <div>
               <h3 className="text-sm font-mono font-bold text-cyan-400 uppercase tracking-widest mb-3">
-                Degrees
+                Education
               </h3>
               <div className="space-y-3 text-xs">
                 <div>
@@ -203,7 +277,7 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
                     Master of Computer Applications (MCA)
                   </div>
                   <div className="text-slate-400">
-                    Sister Nivedita University
+                    Sister Nivedita University • 2022 — 2024
                   </div>
                 </div>
                 <div>
@@ -211,7 +285,7 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
                     Bachelor of Computer Applications (BCA)
                   </div>
                   <div className="text-slate-400">
-                    Siliguri Institute of Technology
+                    Siliguri Institute of Technology • 2019 — 2022
                   </div>
                 </div>
               </div>
@@ -221,12 +295,18 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
               <h3 className="text-sm font-mono font-bold text-emerald-400 uppercase tracking-widest mb-3">
                 Certifications
               </h3>
-              <div className="text-xs">
-                <div className="font-bold text-white">
-                  Deloitte Data Analytics &amp; Technology Certification
+              <div className="space-y-2 text-xs">
+                <div>
+                  <div className="font-bold text-white">
+                    Deloitte Data Analytics Certification
+                  </div>
+                  <div className="text-slate-400">Issued: June 2025</div>
                 </div>
-                <div className="text-slate-400">
-                  Issued: June 2025 • Verified Credential
+                <div>
+                  <div className="font-bold text-white">
+                    Deloitte Australia Technology Certification
+                  </div>
+                  <div className="text-slate-400">Issued: June 2025</div>
                 </div>
               </div>
             </div>

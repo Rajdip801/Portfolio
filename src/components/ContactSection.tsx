@@ -224,7 +224,7 @@ export default function ContactSection() {
                 <span>GitHub</span>
               </a>
               <a
-                href="https://www.linkedin.com/in/real-rajdip-ghosh/"
+                href="https://www.linkedin.com/in/tech-rajdip-ghosh/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="spotlight-card px-4 py-3 rounded-xl backdrop-blur-md flex items-center space-x-2 text-xs font-mono text-slate-300 hover:text-cyan-400 transition"
